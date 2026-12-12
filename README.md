@@ -1,15 +1,16 @@
-
 # Hi, I'm Sunil Singh 👋
 
-### Aspiring Full Stack Developer | Computer Science Engineering Student
+### Aspiring Full Stack Developer | B.E. Computer Science and Engineering Student
 
-I'm a Computer Science Engineering student passionate about building practical software applications and exploring AI-powered solutions.
+I'm a Computer Science and Engineering student passionate about software development, building practical applications, and exploring AI-powered technologies.
 
-- 🎓 B.E. Computer Science Engineering (2023–2027)
+- 🎓 B.E. Computer Science and Engineering (2023–2027)
 - 💻 Interested in Full Stack Development and Software Engineering
-- 🌱 Currently improving my skills in React, Node.js, Python and Java
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🎯 Looking for opportunities as a Junior Full Stack Developer / Software Developer
+- 🌱 Currently strengthening my skills in React.js, Node.js, Python, and Java
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🎯 Aspiring to start my career as a Junior Full Stack Developer / Software Developer
+
+---
 
 ### 🛠️ Technical Skills
 
@@ -26,24 +27,41 @@ I'm a Computer Science Engineering student passionate about building practical s
 - MySQL, MongoDB
 
 **Tools & Platforms**
-- Git, GitHub, Google Cloud, Postman
+- Git, GitHub, Google Cloud
 
-### 🚀 Projects
+---
+
+### 🚀 Featured Project
 
 **AI-Driven Placement Preparation with Personalized Career Guidance**
 
-- Academic project focused on AI-driven placement preparation and personalized career guidance.
-- Tech stack: React.js, Spring Boot, FastAPI, Python, MySQL.
-- More project details and source code will be available in the project repository.
+An academic project focused on helping students prepare for placement opportunities through AI-powered analysis and personalized career guidance.
+
+**Key Modules**
+- Resume Analysis
+- Job Matching
+- Aptitude Assessment
+- Skill Gap Analysis
+- Personalized Career Guidance
+- Performance Tracking
+
+**Technology Stack:** React.js, Spring Boot, Python, FastAPI, MySQL, Sentence-BERT.
+
+🔗 **[View Project Repository](https://github.com/Sunil-coder1/AI-Driven-Placement-Preparation)**
+
+---
 
 ### 📜 Certifications
 
 - Front-End Development with React.js
 - Data Science
 
+---
+
 ### 📫 Connect With Me
 
-- GitHub: https://github.com/Sunil-coder1
+- GitHub: [@Sunil-coder1](https://github.com/Sunil-coder1)
+- Project: [AI-Driven Placement Preparation](https://github.com/Sunil-coder1/AI-Driven-Placement-Preparation)
 
 ---
 
